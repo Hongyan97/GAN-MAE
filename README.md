@@ -1,3 +1,14 @@
+## Citation & Related Manuscript
+
+This code is **directly associated** with the manuscript currently under review at *The Visual Computer*.
+
+If you use this code in your research, please kindly cite the corresponding paper:
+
+**Adversarial Masked Autoencoder with Variational Contrastive Learning for Few-Shot Hyperspectral Image Classification**
+
+We sincerely appreciate your support!
+
+
 python main.py --dataset 数据集名字  --patch_size 输入数据空间大小 --lr 学习率 --epoch 训练轮次 --run 重复进行多次实验，作用是取平均值 --load_data 加载数据比例共有（0.01，0.03，0.05，0.10，0.15）种  --class_balancing 类别平衡设置，无需更改
 
 运行svm分类器
